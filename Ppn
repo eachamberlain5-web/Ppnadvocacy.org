@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Policyholder Protection Network (PPN) - SIU Rights Advocacy</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+        }
+        .section-heading {
+            border-left: 4px solid #005691; /* Dark Blue Accent */
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-gray-800 flex items-center">
+                <svg class="w-6 h-6 mr-2 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 111.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.007 12.007 0 002.944 12c.047 1.565.313 3.102.793 4.582A12.001 12.001 0 0012 21.056c1.565-.047 3.102-.313 4.582-.793a12.001 12.001 0 003.04-8.618V6.002z"></path></svg>
+                PPN
+            </h1>
+            <nav class="hidden md:flex space-x-8 text-gray-600 font-medium">
+                <a href="#mission" class="hover:text-indigo-600 transition duration-150">Our Mission</a>
+                <a href="#resources" class="hover:text-indigo-600 transition duration-150">Resources</a>
+                <a href="#advocacy" class="hover:text-indigo-600 transition duration-150">Advocacy</a>
+                <a href="#contact" class="px-4 py-2 bg-indigo-600 text-white rounded-full hover:bg-indigo-700 transition duration-150 shadow-lg">Get Help</a>
+            </nav>
+            <!-- Mobile Menu Button (Hamburger) -->
+            <button class="md:hidden text-gray-600 focus:outline-none" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="md:hidden hidden bg-gray-50 border-t border-gray-200">
+            <a href="#mission" class="block py-3 px-4 text-gray-700 hover:bg-gray-100">Our Mission</a>
+            <a href="#resources" class="block py-3 px-4 text-gray-700 hover:bg-gray-100">Resources</a>
+            <a href="#advocacy" class="block py-3 px-4 text-gray-700 hover:bg-gray-100">Advocacy</a>
+            <a href="#contact" class="block py-3 px-4 text-indigo-600 font-semibold hover:bg-indigo-50">Get Help</a>
+        </div>
+    </header>
+
+    <!-- Hero Section: Mission and Call to Action -->
+    <section id="mission" class="bg-indigo-600 text-white py-20 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="bg-white text-indigo-600 inline-block px-3 py-1 text-sm font-semibold rounded-full mb-3 shadow-lg">
+                Consumer Rights Advocacy
+            </div>
+            <h2 class="text-4xl sm:text-5xl font-extrabold mb-4">
+                Your Claim is Under Investigation. <span class="text-yellow-300 block sm:inline">Know Your Rights.</span>
+            </h2>
+            <p class="text-xl max-w-3xl mx-auto mb-8 opacity-90">
+                The Policyholder Protection Network empowers policyholders facing Special Investigation Unit (SIU) scrutiny with clear legal resources, timely information, and the advocacy needed for a fair claim resolution.
+            </p>
+            <a href="#toolkit" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-full text-indigo-600 bg-white hover:bg-gray-100 md:text-lg transition duration-300 shadow-xl transform hover:scale-105">
+                Download Free SIU Toolkit &rarr;
+            </a>
+        </div>
+    </section>
+
+    <!-- Core Programs/Resources Section -->
+    <section id="resources" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl font-bold text-gray-800 mb-10 text-center section-heading mx-auto w-fit">
+                Our Three Pillars of Protection
+            </h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Resource 1: SIU Investigation Toolkit (Education) -->
+                <div id="toolkit" class="bg-gray-50 p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border border-gray-100">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-full bg-indigo-100 text-indigo-600 mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5s3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18s-3.332.477-4.5 1.253"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-3">The SIU Rights Toolkit</h4>
+                    <p class="text-gray-600 mb-4">Your essential guide to navigating an insurance investigation. Includes pre-EUO checklists, communication logs, and state-specific deadlines for claim decisions.</p>
+                    <button class="w-full text-center py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition duration-150">
+                        Access Resources
+                    </button>
+                </div>
+
+                <!-- Resource 2: Deconstructed Letter Tool (Clarity) -->
+                <div class="bg-gray-50 p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border border-gray-100">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-full bg-yellow-100 text-yellow-600 mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h10m-9 4h4m-3 2h2m-1-4V4m0 0l-3 3m3-3l3 3"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-3">Deconstruct Your SIU Letter</h4>
+                    <p class="text-gray-600 mb-4">Instantly understand confusing jargon like "Reservation of Rights" and "Material Misrepresentation." We provide clear, plain-language definitions and recommended next steps.</p>
+                    <button class="w-full text-center py-2 bg-yellow-600 text-white rounded-lg hover:bg-yellow-700 transition duration-150">
+                        Analyze Your Letter
+                    </button>
+                </div>
+
+                <!-- Resource 3: Policy Advocacy (Systemic Change) -->
+                <div id="advocacy" class="bg-gray-50 p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border border-gray-100">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-full bg-green-100 text-green-600 mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-semibold text-gray-900 mb-3">Regulator & Policy Reform</h4>
+                    <p class="text-gray-600 mb-4">We aggregate data from consumer experiences to advocate for stricter state-level SIU transparency and accountability standards at the DOI level.</p>
+                    <a href="#" class="w-full block text-center py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition duration-150">
+                        View Our Research
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- State-Specific Information Callout -->
+    <section class="bg-indigo-50 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h4 class="text-2xl font-bold text-gray-800 mb-4">Confused about your state's deadlines?</h4>
+            <p class="text-lg text-gray-600 mb-6">Insurance regulations vary wildly by state. Our resources are tailored to your location to ensure you have the precise information you need.</p>
+            <div class="max-w-xs mx-auto">
+                <select class="w-full border-gray-300 rounded-lg shadow-sm focus:border-indigo-500 focus:ring-indigo-500 p-3">
+                    <option>Select Your State...</option>
+                    <option>Alabama</option>
+                    <option>California</option>
+                    <option>Florida</option>
+                    <option>Texas</option>
+                    <!-- Add more states here! -->
+                </select>
+            </div>
+            <p class="text-sm text-gray-500 mt-3">This feature helps us provide accurate regulatory guidance.</p>
+        </div>
+    </section>
+
+    <!-- Contact & Get Help Form (Call to Action) -->
+    <section id="contact" class="py-16 sm:py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl font-bold text-gray-800 mb-10 text-center section-heading mx-auto w-fit">
+                Start Your Path to a Fair Claim
+            </h3>
+            <p class="text-lg text-gray-600 text-center mb-8 max-w-2xl mx-auto">
+                If your claim has been referred to SIU, contact us for an initial resource referral. We'll connect you with the tools you need right now.
+            </p>
+
+            <div class="bg-white p-8 rounded-xl shadow-2xl border border-gray-100">
+                <form onsubmit="handleSubmit(event)">
+                    <div class="mb-6">
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                        <input type="text" id="name" name="name" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500">
+                    </div>
+
+                    <div class="mb-6">
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                        <input type="email" id="email" name="email" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500">
+                    </div>
+
+                    <div class="mb-6">
+                        <label for="summary" class="block text-sm font-medium text-gray-700 mb-2">Brief Claim Summary (What kind of claim, e.g., Auto accident, House fire)</label>
+                        <textarea id="summary" name="summary" rows="4" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-3 bg-indigo-600 text-white font-semibold rounded-full hover:bg-indigo-700 transition duration-200 shadow-md">
+                        Request Resources Now
+                    </button>
+                </form>
+
+                <div id="success-message" class="hidden mt-6 p-4 bg-green-100 text-green-700 rounded-lg text-center font-medium">
+                    Thank you! We have received your request and will send your initial resources shortly.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-4 text-xl font-bold">Policyholder Protection Network (PPN)</div>
+            <p class="text-sm text-gray-400 mb-6">
+                PPN is a pending 501(c)(3) non-profit organization. We provide education and advocacy, not legal advice. Always consult a qualified attorney for your specific claim.
+            </p>
+            <div class="flex justify-center space-x-6 text-gray-400">
+                <a href="#" class="hover:text-white transition duration-150">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition duration-150">Terms of Use</a>
+                <a href="#" class="hover:text-white transition duration-150">Contact Us</a>
+            </div>
+            <p class="mt-6 text-xs text-gray-500">&copy; 2026 Policyholder Protection Network. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault(); // Stop the default form submission
+
+            // Simple form simulation: In a real environment, this data would be sent to a server/database
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const summary = document.getElementById('summary').value;
+
+            console.log("Form Submitted to PPN:");
+            console.log("Name:", name);
+            console.log("Email:", email);
+            console.log("Summary:", summary);
+
+            // Clear the form
+            event.target.reset();
+
+            // Display success message
+            const successMessage = document.getElementById('success-message');
+            successMessage.classList.remove('hidden');
+            
+            // Hide the message after a few seconds
+            setTimeout(() => {
+                successMessage.classList.add('hidden');
+            }, 5000); 
+        }
+    </script>
+</body>
+</html>
+
